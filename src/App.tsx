@@ -15,8 +15,10 @@ const PlanStandard = lazy(() => import("./pages/plans/PlanStandard"));
 const PlanMasterOrto = lazy(() => import("./pages/plans/PlanMasterOrto"));
 const PlanVip = lazy(() => import("./pages/plans/PlanVip"));
 const PlanEmpresarial = lazy(() => import("./pages/plans/PlanEmpresarial"));
+const PlanoOdontologicoDF = lazy(() => import("./pages/PlanoOdontologicoDF"));
 const Network = lazy(() => import("./pages/Network"));
 const Beneficiary = lazy(() => import("./pages/Beneficiary"));
+const PortalCliente = lazy(() => import("./pages/PortalCliente"));
 const ContactSupport = lazy(() => import("./pages/ContactSupport"));
 const About = lazy(() => import("./pages/About"));
 const Blog = lazy(() => import("./pages/Blog"));
@@ -48,8 +50,10 @@ const App = () => (
                 <Route path="/planos/master-orto" element={<PlanMasterOrto />} />
                 <Route path="/planos/vip" element={<PlanVip />} />
                 <Route path="/planos/empresarial" element={<PlanEmpresarial />} />
+                <Route path="/plano-odontologico-df" element={<PlanoOdontologicoDF />} />
                 <Route path="/rede-credenciada" element={<Network />} />
                 <Route path="/beneficiario" element={<Beneficiary />} />
+                <Route path="/portal-do-cliente" element={<PortalCliente />} />
                 <Route path="/atendimento" element={<ContactSupport />} />
                 <Route path="/sobre" element={<About />} />
                 <Route path="/blog" element={<Blog />} />

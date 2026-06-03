@@ -77,8 +77,8 @@ const Navbar = () => {
               ÁREA DO CREDENCIADO →
             </Link>
             
-            <Link to="/beneficiario" className="text-xs font-medium text-foreground/80 hover:text-primary transition-colors flex items-center gap-1">
-              ÁREA DO BENEFICIÁRIO →
+            <Link to="/portal-do-cliente" className="text-xs font-medium text-foreground/80 hover:text-primary transition-colors flex items-center gap-1">
+              PORTAL DO CLIENTE →
             </Link>
             
             <Link to="/contrate">
@@ -179,6 +179,11 @@ const Navbar = () => {
             FAQ
           </button>
 
+          {/* Portal do Cliente */}
+          <Link to="/portal-do-cliente" className={`text-sm font-medium transition-colors hover:text-primary ${isActive("/portal-do-cliente") ? "text-primary" : "text-foreground/80"}`}>
+            Portal do Cliente
+          </Link>
+
           {/* Contato */}
           <Link to="/atendimento" className={`text-sm font-medium transition-colors hover:text-primary ${isActive("/atendimento") ? "text-primary" : "text-foreground/80"}`}>
             Contato
@@ -253,9 +258,9 @@ const Navbar = () => {
                 Credenciamento
               </Link>
               
-              <Link to="/beneficiario" onClick={() => setIsOpen(false)}>
+              <Link to="/portal-do-cliente" onClick={() => setIsOpen(false)}>
                 <Button variant="outline" className="w-full mt-2">
-                  SOU CLIENTE
+                  PORTAL DO CLIENTE
                 </Button>
               </Link>
               <Link to="/contrate" onClick={() => setIsOpen(false)}>
